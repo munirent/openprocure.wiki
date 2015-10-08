@@ -1,1 +1,1 @@
-Welcome to the procurify wiki!
+Welcome to the OpenProcure Wiki
