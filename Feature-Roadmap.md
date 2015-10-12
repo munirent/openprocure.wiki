@@ -6,3 +6,4 @@ The **Roadmap** includes a list of features agreed upon by the community. The **
 ## Ideas
 * Create logo for OpenProcure by [thekenz](https://github.com/thekenz)
 * Add visualizations on top of existing tool by [thekenz](https://github.com/thekenz)
+* Change Favicon at the top of the page by [thekenz](https://github.com/thekenz)
