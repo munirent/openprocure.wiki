@@ -3,6 +3,7 @@ The **Roadmap** includes a list of features agreed upon by the community. The **
 
 
 ## Roadmap
+* add search methodology to readme.md by [alan707](https://github.com/alan707)
 ## Ideas
 * Create logo for OpenProcure by [thekenz](https://github.com/thekenz)
 * Add visualizations on top of existing tool by [thekenz](https://github.com/thekenz)
