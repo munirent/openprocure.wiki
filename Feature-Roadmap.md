@@ -4,4 +4,5 @@ The **Roadmap** includes a list of features agreed upon by the community. The **
 
 ## Roadmap
 ## Ideas
+* Create logo for OpenProcure
 
