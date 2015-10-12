@@ -3,13 +3,13 @@ The **Roadmap** includes a list of features agreed upon by the community. The **
 
 
 ## Roadmap
-* add search methodology to readme.md by [alan707](https://github.com/alan707)
-* Start a Procurement Blog on tumblr and link to OP by [thekenz](https://github.com/thekenz)
+* [ ] add search methodology to readme.md by [alan707](https://github.com/alan707)
+* [ ] Start a Procurement Blog on tumblr and link to OP by [thekenz](https://github.com/thekenz)
 
 ## Ideas
-* Create logo for OpenProcure by [thekenz](https://github.com/thekenz)
-* Add visualizations on top of existing tool by [thekenz](https://github.com/thekenz)
-* Change Favicon at the top of the page by [thekenz](https://github.com/thekenz)
-* Add total agency operating budget column to the data by [kensawtelle](https://github.com/kensawtelle)
-* Make a votable wishlist of agencies that the community would like to add to OpenProcure by [thekenz](https://github.com/thekenz)
-* Add different purchasing levels to the data, see [issue#21](https://github.com/munirent/openprocure/issues/21) and [issue#13](https://github.com/munirent/openprocure/issues/13) by [thekenz](https://github.com/thekenz), [alan707](https://github.com/alan707)
+* [ ] Create logo for OpenProcure by [thekenz](https://github.com/thekenz)
+* [ ] Add visualizations on top of existing tool by [thekenz](https://github.com/thekenz)
+* [ ] Change Favicon at the top of the page by [thekenz](https://github.com/thekenz)
+* [ ] Add total agency operating budget column to the data by [kensawtelle](https://github.com/kensawtelle)
+* [ ] Make a votable wishlist of agencies that the community would like to add to OpenProcure by [thekenz](https://github.com/thekenz)
+* [ ] Add different purchasing levels to the data, see [issue#21](https://github.com/munirent/openprocure/issues/21) and [issue#13](https://github.com/munirent/openprocure/issues/13) by [thekenz](https://github.com/thekenz), [alan707](https://github.com/alan707)
